@@ -445,8 +445,13 @@ const PROVIDERS={
               defBase:"https://api.doubleword.ai/v1",
               seed:["deepseek-v4-pro","deepseek-v4-flash","deepseek-v3.2","qwen3-coder",
                     "gpt-oss-120b","kimi-k2.6","glm-5","minimax-m3"]},
+  nebius:    {label:"Nebius Token Factory", side:"open", kind:"openai",
+              defBase:"https://api.tokenfactory.nebius.com/v1",
+              seed:["deepseek-ai/DeepSeek-V3-0324","deepseek-ai/DeepSeek-R1-0528",
+                    "Qwen/Qwen3-235B-A22B-Instruct-2507","Qwen/Qwen3-Coder-480B-A35B-Instruct",
+                    "meta-llama/Llama-3.3-70B-Instruct","openai/gpt-oss-120b"]},
 };
-const SIDE_PROVIDERS={A:["openai","anthropic"],B:["baseten","doubleword"]};
+const SIDE_PROVIDERS={A:["openai","anthropic"],B:["baseten","doubleword","nebius"]};
 const DEFAULT_PROV={A:"openai",B:"baseten"};
 const ANTHROPIC_VERSION="2023-06-01";
 const ANTHROPIC_MAXTOK=4096;
